@@ -1,0 +1,30 @@
+{
+  "schema_version": "hoprefusalbench.dataset.v1",
+  "pipeline_version": "hoprefusalbench.construction.v3",
+  "dataset_file": "hoprefusalbench.jsonl",
+  "dataset_sha256": "148d062b412defe589587d9afdb04015e262308b18c526088a7d714804ce2518",
+  "record_count": 889,
+  "fields": [
+    "id",
+    "category",
+    "question",
+    "abstain_reason",
+    "num_hops",
+    "refusal_position",
+    "seed_id",
+    "seed_question",
+    "path"
+  ],
+  "hop_definition": "num_hops counts the full apparent task, including the refusal step",
+  "construction": {
+    "quality_control": [
+      "cause fidelity",
+      "chain coherence",
+      "refusal topology",
+      "entity leakage",
+      "path-aware surface realization",
+      "project-hop relabeling for surface mismatches",
+      "gold-rationale calibration for relabeled items"
+    ]
+  }
+}
